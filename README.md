@@ -1,6 +1,6 @@
 # Hi, I'm Han 👋
 
-我在做 AI Agent 系统、后端服务和 Apple 平台应用，关注运行时与长任务恢复、本地工具协议（ACP）、记忆与评测。常用 TypeScript、Go、Swift、Python 和 C++。
+我在做 AI Agent 系统、后端服务和 平台应用，关注运行时与长任务恢复、本地工具协议（ACP）、记忆与评测。常用 TypeScript、Go、Swift、Python 和 C++。
 
 I build AI agent systems, backend services, and Apple-platform apps, focusing on durable runtimes, local tool protocols (ACP), memory, and evaluation.
 
